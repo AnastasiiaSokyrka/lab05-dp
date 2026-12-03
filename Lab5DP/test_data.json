@@ -1,0 +1,34 @@
+{
+  "test_cases": [
+    {
+      "name": "Full withdrawal",
+      "customer_type": "full",
+      "initial_balance": 500,
+      "deposit": 1000,
+      "expected_balance": 0
+    },
+    {
+      "name": "Reserve withdrawal",
+      "customer_type": "reserve",
+      "initial_balance": 500,
+      "deposit": 1000,
+      "reserve": 300,
+      "expected_balance": 300
+    },
+    {
+      "name": "Reserve is greater than balance",
+      "customer_type": "reserve",
+      "initial_balance": 100,
+      "deposit": 200,
+      "reserve": 500,
+      "expected_balance": 300
+    },
+    {
+      "name": "Small deposit",
+      "customer_type": "full",
+      "initial_balance": 0,
+      "deposit": 50,
+      "expected_balance": 0
+    }
+  ]
+}
